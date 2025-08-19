@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Your Album Landing Page</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            margin: 0;
+            padding: 0;
+            text-align: center;
+            background-color: #111;
+            color: white;
+        }
+        header {
+            padding: 20px;
+        }
+        img.album-cover {
+            max-width: 300px;
+            border-radius: 10px;
+            box-shadow: 0 0 20px rgba(255, 255, 255, 0.3);
+        }
+        img.artist-photo {
+            max-width: 150px;
+            border-radius: 50%;
+            margin-top: 15px;
+            box-shadow: 0 0 15px rgba(255, 255, 255, 0.3);
+        }
+        audio {
+            margin-top: 15px;
+        }
+        .download-btn {
+            display: inline-block;
+            margin-top: 20px;
+            padding: 12px 25px;
+            background-color: #ff4757;
+            color: white;
+            text-decoration: none;
+            font-weight: bold;
+            border-radius: 25px;
+        }
+        .download-btn:hover {
+            background-color: #e84118;
+        }
+        footer {
+            margin-top: 30px;
+            font-size: 0.9em;
+            color: #bbb;
+        }
+    </style>
+</head>
+<body>
+
+    <header>
+        <h1 id="album-title">Smile of mine</h1>
+        <p>By <span id="artist-name">PraizeOne</span></p>
+        <p>Release Date: <span id="release-date">2025-08-14</span></p>
+    </header>
+
+    <section>
+        <img class="album-cover" src="The Smile of Mine Design.png" alt="Album Cover">
+        <br>
+        <audio controls>
+            <source src="song.mp3" type="audio/mpeg">
+            Your browser does not support the audio element.
+        </audio>
+        <br>
+        <a class="download-btn" href="song.mp3" download>Download Song</a>
+    </section>
+
+    <section>
+        <img class="artist-photo" src="artist-photo.jpg" alt="Artist Photo">
+    </section>
+
+    <footer>
+        &copy; 2025 Eniye PraiseGod. All rights reserved.
+    </footer>
+
+</body>
+</html>

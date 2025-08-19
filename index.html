@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>smile of mine-PraizeOne</title>
+    <style>
+        body {
+        margin: 0;
+        padding: 0;
+        font-family: 'Arial', sans-serif;
+        background: linear-gradient(135deg, #330606, #cfaf0e); /* dark gradient */
+        color: white; /* muted gold */
+        text-align: center;
+        }
+        header {
+            padding: 20px;
+        }
+        img.album-cover {
+            max-width: 300px;
+            border-radius: 10px;
+            box-shadow: 0 0 20px rgba(255, 255, 255, 0.3);
+        }
+        img.artist-photo {
+            width: 150px;
+            margin-top: 15px;
+            box-shadow: 0 0 15px rgba(255, 255, 255, 0.3);
+        }
+        audio {
+            margin-top: 15px;
+        }
+        .download-btn {
+            display: inline-block;
+            margin-top: 20px;
+            padding: 12px 25px;
+            background-color: #ff4757;
+            color: white;
+            text-decoration: none;
+            font-weight: bold;
+            border-radius: 25px;
+        }
+        .download-btn:hover {
+            background-color: #e84118;
+        }
+        footer {
+            margin-top: 30px;
+            font-size: 0.9em;
+            color: #bbb;
+        }
+    </style>
+</head>
+<body>
+
+    <header>
+         <img class="album-cover" src="The Smile of Mine Design.png" alt="">
+        <br>
+        <section>
+            <img class="artist-photo" src="./WhatsApp Image 2025-08-18 at 09.55.52_02cc5067.jpg" alt="Artist Photo">
+        </section>
+        <h1 id="album-title">smile of mine</h1>
+        <p>By <span id="artist-name">PraizeOne</span></p>
+        <p>Release Date: <span id="release-date">2025-08-14</span></p>
+    </header>
+
+    <section>
+        <audio controls>
+            <source src="sources/lady-gaga-bruno-mars-die-with-a-smile.mp3"type="audio/mpeg">
+            Your browser does not support the audio element.
+        </audio>
+        <br>
+        <a class="download-btn" href="sources/lady-gaga-bruno-mars-die-with-a-smile.mp3"download>Download Song</a>
+    </section>
+    <footer>
+        &copy; 2025 Eniye praisegod. All rights reserved.
+    </footer>
+
+</body>
+</html>
